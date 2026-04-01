@@ -1,3 +1,5 @@
+The below is what I learned from this project.
+
 Pages > ProjectDetail
 ## useEffect(): 
 1) always placed top in the function component
