@@ -18,3 +18,20 @@ The below is what I learned from this project.
 - git add .
 - git commit -m "text"
 - git push
+
+### 4. How to write a React Component
+function Component() {
+  // 1️⃣ state
+  const [data, setData] = useState();
+
+  // 2️⃣ function
+  const fetchData = () => {};
+
+  // 3️⃣ useEffect
+  useEffect(() => {
+    fetchData();
+  }, []);
+
+  // 4️⃣ return
+  return <div />;
+}
