@@ -20,7 +20,7 @@ The below is what I learned from this project.
 - git push
 
 ### 4. How to write a React Component
-function Component() {
+function Component() { <br/>
   // 1️⃣ state
   const [data, setData] = useState();
 
