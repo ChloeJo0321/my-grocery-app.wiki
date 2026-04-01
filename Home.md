@@ -13,3 +13,8 @@ The below is what I learned from this project.
 ? "Added to Cart"
 : "Add to Cart" }
 
+### 3. Git commit
+git pull
+git add .
+git commit -m "text"
+git push
