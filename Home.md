@@ -1,2 +1,3 @@
-Welcome to the my-grocery-app wiki!
+Project Detail
+
 - useEffect(): placed top in the function component
