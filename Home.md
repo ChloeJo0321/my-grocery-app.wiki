@@ -20,18 +20,18 @@ The below is what I learned from this project.
 - git push
 
 ### 4. How to write a React Component
-function Component() { <br/>
-  // 1️⃣ state <br/>
-  const [data, setData] = useState(); <br/>
+function Component() {  
+  // 1️⃣ state  
+  const [data, setData] = useState();
 
-  // 2️⃣ function <br/>
-  const fetchData = () => {}; <br/>
+  // 2️⃣ function  
+  const fetchData = () => {};  
 
-  // 3️⃣ useEffect <br/>
-  useEffect(() => { <br/>
-    fetchData(); <br/>
-  }, []); <br/>
+  // 3️⃣ useEffect  
+  useEffect(() => {  
+    fetchData();  
+  }, []);  
 
-  // 4️⃣ return <br/>
-  return <div />; <br/>
+  // 4️⃣ return  
+  return <div />;  
 } 
