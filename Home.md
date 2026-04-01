@@ -9,7 +9,7 @@ The below is what I learned from this project.
 ### Changing button text using ternary Operator (JS)
 { isData === true
 ? "Already in Cart"
-:isData === false
+: isData === false
 ? "Added to Cart"
 : "Add to Cart" }
 
