@@ -33,5 +33,5 @@ function Component() {
   }, []);  
 
   // 4️⃣ return  
-  return <div />;  
+  return <div />;
 } 
