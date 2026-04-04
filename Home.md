@@ -38,7 +38,7 @@ function Component() {
 
 ### 5. Event handler function to handle change in product quantity  
 e.g.  
-const handleChange = (event) => {  
->> setQuantity(event.target.value);
+```const handleChange = (event) => {  
+setQuantity(event.target.value);
 };
 
