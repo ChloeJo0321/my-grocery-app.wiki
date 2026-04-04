@@ -63,17 +63,5 @@ function ChangeQuantity() {
   }  
 ```
 - Event props used in React e.g. onChange
-| Event Prop | Trigger Condition | Example |
-|------------|-----------------|--------|
-| `onClick` | When an element is clicked | Button click |
-| `onChange` | When a value changes | `<input>`/`<select>` value change |
-| `onSubmit` | When a form is submitted | `<form>` submission |
-| `onFocus` | When an element gains focus | Clicking into an input field |
-| `onBlur` | When an element loses focus | Leaving an input field |
-| `onKeyDown` | When a keyboard key is pressed | Enter, Esc, etc. |
-| `onKeyUp` | When a keyboard key is released | Checking typed text |
-| `onMouseEnter` | When the mouse pointer enters an element | Hover effect start |
-| `onMouseLeave` | When the mouse pointer leaves an element | Hover effect end |
-| `onDoubleClick` | When an element is double-clicked | Image zoom, etc. |
-| `onDrag` / `onDrop` | When dragging starts / ends | File upload |
-| `onInput` | When the input value changes (`input` event) | Real-time input handling |
+<img width="1712" height="1298" alt="image" src="https://github.com/user-attachments/assets/438c0add-b7e2-4041-a653-f259aa5ca3ae" />
+
