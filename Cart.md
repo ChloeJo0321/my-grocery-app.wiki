@@ -4,7 +4,7 @@
 
 # useRef vs. useState
 
-How to update total price  
+How to update total price
 ```js
 setTotal((total) => total + itemTotal);
 ```
