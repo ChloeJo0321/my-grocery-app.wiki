@@ -3,3 +3,6 @@
 
 
 # useRef vs. useState
+
+Update total
+  setTotal((total) => total + itemTotal);
