@@ -4,5 +4,5 @@
 
 # useRef vs. useState
 
-Update total
+Update total  
   setTotal((total) => total + itemTotal);
