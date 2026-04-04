@@ -63,5 +63,5 @@ function ChangeQuantity() {
   }  
 ```
 - Event props used in React e.g. onChange
-<img width="700" height="850" alt="image" src="https://github.com/user-attachments/assets/438c0add-b7e2-4041-a653-f259aa5ca3ae" />
+<img width="400" height="550" alt="image" src="https://github.com/user-attachments/assets/438c0add-b7e2-4041-a653-f259aa5ca3ae" />
 
