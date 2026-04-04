@@ -63,24 +63,17 @@ function ChangeQuantity() {
   }  
 ```
 - Event props used in React e.g. onChange
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Event Prop | Trigger Condition | Example
--- | -- | --
-onClick | When an element is clicked | Button click
-onChange | When a value changes | <input>/<select> value change
-onSubmit | When a form is submitted | <form> submission
-onFocus | When an element gains focus | Clicking into an input field
-onBlur | When an element loses focus | Leaving an input field
-onKeyDown | When a keyboard key is pressed | Enter, Esc, etc.
-onKeyUp | When a keyboard key is released | Checking typed text
-onMouseEnter | When the mouse pointer enters an element | Hover effect start
-onMouseLeave | When the mouse pointer leaves an element | Hover effect end
-onDoubleClick | When an element is double-clicked | Image zoom, etc.
-onDrag / onDrop | When dragging starts / ends | File upload
-onInput | When the input value changes (input event) | Real-time input handling
-
-</body></html><!--EndFragment-->
-</body>
-</html>
+| Event Prop | Trigger Condition | Example |
+|------------|-----------------|--------|
+| `onClick` | When an element is clicked | Button click |
+| `onChange` | When a value changes | `<input>`/`<select>` value change |
+| `onSubmit` | When a form is submitted | `<form>` submission |
+| `onFocus` | When an element gains focus | Clicking into an input field |
+| `onBlur` | When an element loses focus | Leaving an input field |
+| `onKeyDown` | When a keyboard key is pressed | Enter, Esc, etc. |
+| `onKeyUp` | When a keyboard key is released | Checking typed text |
+| `onMouseEnter` | When the mouse pointer enters an element | Hover effect start |
+| `onMouseLeave` | When the mouse pointer leaves an element | Hover effect end |
+| `onDoubleClick` | When an element is double-clicked | Image zoom, etc. |
+| `onDrag` / `onDrop` | When dragging starts / ends | File upload |
+| `onInput` | When the input value changes (`input` event) | Real-time input handling |
