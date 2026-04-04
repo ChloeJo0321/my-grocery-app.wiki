@@ -1,4 +1,4 @@
 The below is what I learned from this project.
 
-## Add to Cart Button
-## Cart
+- Add to Cart Button
+- Cart
