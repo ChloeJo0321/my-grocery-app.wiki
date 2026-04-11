@@ -1,4 +1,4 @@
-## 1. Optimistic Update vs. Pessimistic Update
+### 1. Optimistic Update vs. Pessimistic Update
 
 
 
