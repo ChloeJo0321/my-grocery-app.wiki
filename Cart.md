@@ -1,8 +1,8 @@
-# Optimistic Update vs. Pessimistic Update
+# 1. Optimistic Update vs. Pessimistic Update
 
 
 
-# useRef vs. useState
+# 2. useRef vs. useState
 
 - How to update total price
 ```js
@@ -14,5 +14,5 @@ Reference: https://react.dev/learn/updating-objects-in-state
 
 
 
-## <button onClick={function}> vs. <button onClick={() => function(param)}>
+# 3. <button onClick={function}> vs. <button onClick={() => function(param)}>
 To prevent unnecessary re-rendering and make the function execute only when clicked, use () =>
