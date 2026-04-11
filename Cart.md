@@ -14,5 +14,5 @@ Reference: https://react.dev/learn/updating-objects-in-state
 
 
 
-# `3. <button onClick={function}> vs. <button onClick={() => function(param)}>`
+# 3. `<button onClick={function}> vs. <button onClick={() => function(param)}>`
 To prevent unnecessary re-rendering and make the function execute only when clicked, use () =>
