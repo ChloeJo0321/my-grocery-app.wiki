@@ -1,4 +1,5 @@
-The below is what I learned from this project.
+Takeaways from this project...
 
 - Add to Cart Button
 - Cart
+- Search Bar
